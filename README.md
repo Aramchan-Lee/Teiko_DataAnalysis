@@ -40,7 +40,7 @@ The dependencies are minimal (pandas for data manipulation, scipy for statistica
 
 ## Dashboard
 
-https://teikoclinicaltrial-aub5po9b9suv7wkcinhzdx.streamlit.app/
+https://teikodataanalysis-44rdmuv8yr2ql8e2gwje9w.streamlit.app/
 
 ## Key Findings
 
